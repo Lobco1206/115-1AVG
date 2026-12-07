@@ -57,6 +57,14 @@ MonoBehaviour:
       - 
       - 
       - "01\u534A\u8EAB1.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/01\u982D1"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -73,6 +81,14 @@ MonoBehaviour:
       - 
       - 
       - "01\u534A\u8EAB2.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/01\u982D2"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -89,6 +105,14 @@ MonoBehaviour:
       - 
       - 
       - "02\u534A\u8EAB3.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/02\u982D2"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -105,12 +129,20 @@ MonoBehaviour:
       - 
       - 
       - "02\u534A\u8EAB2.png"
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - "Icon/02\u982D1"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 233
+    textLength: 269
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
@@ -166,9 +198,24 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - Event01
+      - Sprite
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - Event/MRBEAST
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 139
+    textLength: 165
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
@@ -411,9 +458,19 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - BGM02
+      - BGM02
+      - Bgm
+      - BGM02.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Sound
     type: 1
-    textLength: 37
+    textLength: 59
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
