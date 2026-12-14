@@ -86,7 +86,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u300E\u8ACB\u554F\u4F60\u8A8D\u8B58\u91CE\u7378\u5148\u751F\u55CE?\u300F"
+      - "\u300E\u8ACB\u554F\u4F60\u8A8D\u8B58<color=#00BBFF>\u91CE\u7378\u5148\u751F\u55CE</color>?\u300F"
       - 
       - "\u6C88\u8C9301"
       isEmpty: 0
@@ -138,16 +138,6 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - CharacterOff
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - "\u4F46\u662F\u4ED6\u5728\u62115\u6B72\u7684\u6642\u5019\u5C31\u51FA\u8ECA\u798D\u800C\u6B7B\u4E86\u2026"
-      - 
-      - "\u5289\u8C9304"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -162,14 +152,31 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u300E\u53EA\u8981\u53C3\u52A0\u904A\u6232\u4E26\u7372\u52DD\uFF0C\u5C31\u80FD\u7372\u5F975\u5104\u7F8E\u91D1\u300F"
+      - "\u4F46\u662F\u4ED6\u5728\u62115\u6B72\u7684\u6642\u5019\u5C31\u51FA\u8ECA\u798D\u800C\u6B7B\u4E86\u2026"
       - 
-      - "\u6C88\u8C9302"
+      - "\u5289\u8C9304"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 10
       debugIndex: 10
+      strings:
+      - Character
+      - "\u5289\u8C93_\u5E73"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u300E\u53EA\u8981\u53C3\u52A0\u904A\u6232\u4E26\u7372\u52DD\uFF0C\u5C31\u80FD\u7372\u5F97<size=+8>5\u5104\u7F8E\u91D1</size>\u300F"
+      - 
+      - "\u6C88\u8C9302"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - Character
       - "\u6C88\u8C93_\u5687\u5230"
@@ -185,8 +192,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - 
       - 
@@ -202,8 +209,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
+    - rowIndex: 13
+      debugIndex: 13
       strings:
       - Character
       - "\u6C88\u8C93_\u958B\u5FC3"
@@ -219,8 +226,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 13
-      debugIndex: 13
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - 
       - 
@@ -236,8 +243,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 14
-      debugIndex: 14
+    - rowIndex: 15
+      debugIndex: 15
       strings:
       - 
       - 
@@ -251,8 +258,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 15
-      debugIndex: 15
+    - rowIndex: 16
+      debugIndex: 16
       strings:
       - Sprite
       - EventImage
@@ -260,23 +267,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 16
-      debugIndex: 16
+    - rowIndex: 17
+      debugIndex: 17
       strings:
       - WaitInput
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 17
-      debugIndex: 17
+    - rowIndex: 18
+      debugIndex: 18
       strings:
       - SpriteOff
       - EventImage
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 18
-      debugIndex: 18
+    - rowIndex: 19
+      debugIndex: 19
       strings:
       - 
       - 
@@ -290,15 +297,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 19
-      debugIndex: 19
+    - rowIndex: 20
+      debugIndex: 20
       strings:
       - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 20
-      debugIndex: 20
+    - rowIndex: 21
+      debugIndex: 21
       strings:
       - Selection
       - '*StoryA'
@@ -312,8 +319,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 21
-      debugIndex: 21
+    - rowIndex: 22
+      debugIndex: 22
       strings:
       - Selection
       - '*StoryB'
@@ -327,15 +334,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 22
-      debugIndex: 22
+    - rowIndex: 23
+      debugIndex: 23
       strings:
       - '*StoryA'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 23
-      debugIndex: 23
+    - rowIndex: 24
+      debugIndex: 24
       strings:
       - 
       - 
@@ -349,8 +356,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 24
-      debugIndex: 24
+    - rowIndex: 25
+      debugIndex: 25
       strings:
       - 
       - "\u6C88\u8C93_\u5687\u5230"
@@ -364,23 +371,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 25
-      debugIndex: 25
+    - rowIndex: 26
+      debugIndex: 26
       strings:
       - Jump
       - '*StroyEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 26
-      debugIndex: 26
+    - rowIndex: 27
+      debugIndex: 27
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 27
-      debugIndex: 27
+    - rowIndex: 28
+      debugIndex: 28
       strings:
       - 
       - "\u6C88\u8C93_\u958B\u5FC3"
@@ -394,8 +401,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
-      debugIndex: 28
+    - rowIndex: 29
+      debugIndex: 29
       strings:
       - 
       - 
@@ -409,8 +416,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
-      debugIndex: 29
+    - rowIndex: 30
+      debugIndex: 30
       strings:
       - 
       - "\u5289\u8C93_\u958B\u5FC3"
@@ -424,8 +431,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
-      debugIndex: 30
+    - rowIndex: 31
+      debugIndex: 31
       strings:
       - 
       - "\u6C88\u8C93_\u5687\u5230"
@@ -439,15 +446,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
-      debugIndex: 31
+    - rowIndex: 32
+      debugIndex: 32
       strings:
       - '*StroyEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
-      debugIndex: 32
+    - rowIndex: 33
+      debugIndex: 33
       strings:
       - 
       - 
@@ -457,12 +464,96 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u96A8\u8457\u4E00\u9663\u8F49\u79FB\uFF0C\u4E00\u775C\u773C\u5C31\u5DF2\u7D93\u5728\u4E0D\u540C\u5730\u65B9\u4E86\u3002"
+      - "<b>\u300E\u96A8\u8457\u4E00\u9663\u8F49\u79FB\uFF0C\u4E00\u775C\u773C\u5C31\u5DF2\u7D93\u5728\u4E0D\u540C\u5730\u65B9\u4E86\u3002\u300F</b>"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 33
-      debugIndex: 51
+    - rowIndex: 34
+      debugIndex: 34
+      strings:
+      - BgEvent
+      - CG01
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 35
+      debugIndex: 35
+      strings:
+      - WaitInput
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 36
+      debugIndex: 36
+      strings:
+      - BgEventOff
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 37
+      debugIndex: 37
+      strings:
+      - Shake
+      - Camera
+      - 'time=1
+
+        x=15
+
+        y=15'
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 38
+      debugIndex: 38
+      strings:
+      - FadeOut
+      - '#C63300'
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 39
+      debugIndex: 39
+      strings:
+      - FadeIn
+      - black
+      - 
+      - 
+      - 
+      - 
+      - .5
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 40
+      debugIndex: 40
+      strings:
+      - Bg
+      - "\u9752\u5E74\u516C\u5712"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 41
+      debugIndex: 41
+      strings:
+      - 
+      - "\u6C88\u8C93_\u5687\u5230"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u662F\u7D66\u6211\u5E72\u54EA\u4F86\u4E86\u2026"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 42
+      debugIndex: 55
       strings:
       - EndScenario
       isEmpty: 0
@@ -470,7 +561,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 641
+    textLength: 811
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
     entityIndexTbl: 
@@ -514,7 +605,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 1.3
       - 
       - "01\u534A\u8EAB1.png"
       - 
@@ -602,7 +693,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 269
+    textLength: 272
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
@@ -637,7 +728,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 2
+      - 1.1
       - 
       - aaa.png
       isEmpty: 0
@@ -673,9 +764,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .8
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u91CE\u7378\u80CC\u666F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - BG01.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u9752\u5E74\u516C\u5712"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.8
+      - 
+      - BG02.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 165
+    textLength: 211
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
@@ -1110,7 +1246,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u300E\u8ACB\u554F\u4F60\u8A8D\u8B58\u91CE\u7378\u5148\u751F\u55CE?\u300F"
+      - "\u300E\u8ACB\u554F\u4F60\u8A8D\u8B58<color=#00BBFF>\u91CE\u7378\u5148\u751F\u55CE</color>?\u300F"
       - 
       - "\u6C88\u8C9301"
       isEmpty: 0
@@ -1162,16 +1298,6 @@ MonoBehaviour:
       debugIndex: 8
       strings:
       - CharacterOff
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - 
-      - "\u4F46\u662F\u4ED6\u5728\u62115\u6B72\u7684\u6642\u5019\u5C31\u51FA\u8ECA\u798D\u800C\u6B7B\u4E86\u2026"
-      - 
-      - "\u5289\u8C9304"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
@@ -1186,14 +1312,31 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u300E\u53EA\u8981\u53C3\u52A0\u904A\u6232\u4E26\u7372\u52DD\uFF0C\u5C31\u80FD\u7372\u5F975\u5104\u7F8E\u91D1\u300F"
+      - "\u4F46\u662F\u4ED6\u5728\u62115\u6B72\u7684\u6642\u5019\u5C31\u51FA\u8ECA\u798D\u800C\u6B7B\u4E86\u2026"
       - 
-      - "\u6C88\u8C9302"
+      - "\u5289\u8C9304"
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 10
       debugIndex: 10
+      strings:
+      - Character
+      - "\u5289\u8C93_\u5E73"
+      - 
+      - "\u5DE6\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u300E\u53EA\u8981\u53C3\u52A0\u904A\u6232\u4E26\u7372\u52DD\uFF0C\u5C31\u80FD\u7372\u5F97<size=+8>5\u5104\u7F8E\u91D1</size>\u300F"
+      - 
+      - "\u6C88\u8C9302"
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 11
+      debugIndex: 11
       strings:
       - Character
       - "\u6C88\u8C93_\u5687\u5230"
@@ -1209,8 +1352,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 11
-      debugIndex: 11
+    - rowIndex: 12
+      debugIndex: 12
       strings:
       - 
       - 
@@ -1226,8 +1369,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 12
-      debugIndex: 12
+    - rowIndex: 13
+      debugIndex: 13
       strings:
       - Character
       - "\u6C88\u8C93_\u958B\u5FC3"
@@ -1243,8 +1386,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 13
-      debugIndex: 13
+    - rowIndex: 14
+      debugIndex: 14
       strings:
       - 
       - 
@@ -1260,8 +1403,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 14
-      debugIndex: 14
+    - rowIndex: 15
+      debugIndex: 15
       strings:
       - 
       - 
@@ -1275,8 +1418,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 15
-      debugIndex: 15
+    - rowIndex: 16
+      debugIndex: 16
       strings:
       - Sprite
       - EventImage
@@ -1284,23 +1427,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 16
-      debugIndex: 16
+    - rowIndex: 17
+      debugIndex: 17
       strings:
       - WaitInput
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 17
-      debugIndex: 17
+    - rowIndex: 18
+      debugIndex: 18
       strings:
       - SpriteOff
       - EventImage
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 18
-      debugIndex: 18
+    - rowIndex: 19
+      debugIndex: 19
       strings:
       - 
       - 
@@ -1314,15 +1457,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 19
-      debugIndex: 19
+    - rowIndex: 20
+      debugIndex: 20
       strings:
       - CharacterOff
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 20
-      debugIndex: 20
+    - rowIndex: 21
+      debugIndex: 21
       strings:
       - Selection
       - '*StoryA'
@@ -1336,8 +1479,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 21
-      debugIndex: 21
+    - rowIndex: 22
+      debugIndex: 22
       strings:
       - Selection
       - '*StoryB'
@@ -1351,15 +1494,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 22
-      debugIndex: 22
+    - rowIndex: 23
+      debugIndex: 23
       strings:
       - '*StoryA'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 23
-      debugIndex: 23
+    - rowIndex: 24
+      debugIndex: 24
       strings:
       - 
       - 
@@ -1373,8 +1516,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 24
-      debugIndex: 24
+    - rowIndex: 25
+      debugIndex: 25
       strings:
       - 
       - "\u6C88\u8C93_\u5687\u5230"
@@ -1388,23 +1531,23 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 25
-      debugIndex: 25
+    - rowIndex: 26
+      debugIndex: 26
       strings:
       - Jump
       - '*StroyEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 26
-      debugIndex: 26
+    - rowIndex: 27
+      debugIndex: 27
       strings:
       - '*StoryB'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 27
-      debugIndex: 27
+    - rowIndex: 28
+      debugIndex: 28
       strings:
       - 
       - "\u6C88\u8C93_\u958B\u5FC3"
@@ -1418,8 +1561,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 28
-      debugIndex: 28
+    - rowIndex: 29
+      debugIndex: 29
       strings:
       - 
       - 
@@ -1433,8 +1576,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 29
-      debugIndex: 29
+    - rowIndex: 30
+      debugIndex: 30
       strings:
       - 
       - "\u5289\u8C93_\u958B\u5FC3"
@@ -1448,8 +1591,8 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 30
-      debugIndex: 30
+    - rowIndex: 31
+      debugIndex: 31
       strings:
       - 
       - "\u6C88\u8C93_\u5687\u5230"
@@ -1463,15 +1606,15 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 31
-      debugIndex: 31
+    - rowIndex: 32
+      debugIndex: 32
       strings:
       - '*StroyEnd'
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
-    - rowIndex: 32
-      debugIndex: 32
+    - rowIndex: 33
+      debugIndex: 33
       strings:
       - 
       - 
@@ -1481,62 +1624,92 @@ MonoBehaviour:
       - 
       - 
       - 
-      - "\u96A8\u8457\u4E00\u9663\u8F49\u79FB\uFF0C\u4E00\u775C\u773C\u5C31\u5DF2\u7D93\u5728\u4E0D\u540C\u5730\u65B9\u4E86\u3002"
+      - "<b>\u300E\u96A8\u8457\u4E00\u9663\u8F49\u79FB\uFF0C\u4E00\u775C\u773C\u5C31\u5DF2\u7D93\u5728\u4E0D\u540C\u5730\u65B9\u4E86\u3002\u300F</b>"
       isEmpty: 0
-      isCommentOut: 0
-      debugInfo: 
-    - rowIndex: 33
-      debugIndex: 33
-      strings: []
-      isEmpty: 1
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 34
       debugIndex: 34
-      strings: []
-      isEmpty: 1
+      strings:
+      - BgEvent
+      - CG01
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 35
       debugIndex: 35
-      strings: []
-      isEmpty: 1
+      strings:
+      - WaitInput
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 36
       debugIndex: 36
-      strings: []
-      isEmpty: 1
+      strings:
+      - BgEventOff
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 37
       debugIndex: 37
-      strings: []
-      isEmpty: 1
+      strings:
+      - Shake
+      - Camera
+      - 'time=1
+
+        x=15
+
+        y=15'
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 38
       debugIndex: 38
-      strings: []
-      isEmpty: 1
+      strings:
+      - FadeOut
+      - '#C63300'
+      - 
+      - 
+      - 
+      - 
+      - 1
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 39
       debugIndex: 39
-      strings: []
-      isEmpty: 1
+      strings:
+      - FadeIn
+      - black
+      - 
+      - 
+      - 
+      - 
+      - .5
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 40
       debugIndex: 40
-      strings: []
-      isEmpty: 1
+      strings:
+      - Bg
+      - "\u9752\u5E74\u516C\u5712"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 41
       debugIndex: 41
-      strings: []
-      isEmpty: 1
+      strings:
+      - 
+      - "\u6C88\u8C93_\u5687\u5230"
+      - 
+      - "\u53F3\u908A"
+      - 
+      - 
+      - 
+      - 
+      - "\u9019\u662F\u7D66\u6211\u5E72\u54EA\u4F86\u4E86\u2026"
+      isEmpty: 0
       isCommentOut: 0
       debugInfo: 
     - rowIndex: 42
@@ -1595,6 +1768,30 @@ MonoBehaviour:
       debugInfo: 
     - rowIndex: 51
       debugIndex: 51
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 52
+      debugIndex: 52
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 53
+      debugIndex: 53
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 54
+      debugIndex: 54
+      strings: []
+      isEmpty: 1
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 55
+      debugIndex: 55
       strings:
       - EndScenario
       isEmpty: 0
@@ -1602,6 +1799,6 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Start
     type: 1
-    textLength: 641
+    textLength: 811
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}

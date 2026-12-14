@@ -54,7 +54,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 
+      - 1.3
       - 
       - "01\u534A\u8EAB1.png"
       - 
@@ -142,7 +142,7 @@ MonoBehaviour:
       debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Character
     type: 1
-    textLength: 269
+    textLength: 272
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
@@ -177,7 +177,7 @@ MonoBehaviour:
       - 
       - 
       - 
-      - 2
+      - 1.1
       - 
       - aaa.png
       isEmpty: 0
@@ -213,9 +213,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 4
+      debugIndex: 4
+      strings:
+      - CG01
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - .8
+      - 
+      - CG
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 5
+      debugIndex: 5
+      strings:
+      - "\u91CE\u7378\u80CC\u666F"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - BG01.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 6
+      debugIndex: 6
+      strings:
+      - "\u9752\u5E74\u516C\u5712"
+      - Bg
+      - 
+      - 
+      - 
+      - 
+      - 1.8
+      - 
+      - BG02.png
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 165
+    textLength: 211
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3d045f6e833dd4949862fc21ebebcad6, type: 3}
   - rows:
